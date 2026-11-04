@@ -187,6 +187,7 @@ function Footer() {
         <div className="container mx-auto flex items-center justify-between px-4 py-4 text-sm md:px-6">
           <p className="opacity-60">{t('copyright')}</p>
           <div className="flex gap-4">
+             <a href="https://www.abhimishra.me" className="opacity-60 hover:opacity-100">{t('Developer')}</a>
              <a href="#" className="opacity-60 hover:opacity-100">{t('privacyPolicy')}</a>
              <a href="#" className="opacity-60 hover:opacity-100">{t('termsOfService')}</a>
           </div>
